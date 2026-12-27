@@ -10,7 +10,7 @@
 	"author": "",
 	"license": "MIT",
 	"dependencies": {
-		"axios": "^0.34.0",
+		"axios": "^0.36.0",
 		"express": "4.22.3"
 	},
 	"engines": {
